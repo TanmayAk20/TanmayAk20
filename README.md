@@ -12,17 +12,7 @@ Welcome to my GitHub profile! I'm passionate about building useful software appl
 
 ---
 
-## 🛠️ Technologies & Tools
 
-**Currently Learning & Exploring**
-
-- Python
-- Git & GitHub
-- Software Development
-- AI & Automation
-- Web Development
-
----
 
 ## 🚀 Featured Projects
 
@@ -44,28 +34,12 @@ A café ordering and management application featuring digital ordering and QR-ba
 
 ---
 
-## 📊 GitHub Statistics
-
-
-
-
-
-
-
----
-
-## 📈 Contribution Graph
-
-
-
----
-
 ## 🌐 Connect With Me
 
 - 💻 GitHub: [@TanmayAk20](https://github.com/TanmayAk20)
 - 🌍 Portfolio: Coming Soon
-- 💼 LinkedIn: Add your LinkedIn profile URL
-- 📧 Email: Add your professional email
+- 💼 LinkedIn: (https://www.linkedin.com/in/tanmay-shewale-a95192270/)
+- 📧 Email: shewaletanmay1120@gmail.com
 
 ---
 
