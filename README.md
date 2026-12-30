@@ -36,6 +36,26 @@ A café ordering and management application featuring digital ordering and QR-ba
 
 ## 🌐 Connect With Me
 
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="YOUR_INSTAGRAM_URL">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="YOUR_YOUTUBE_URL">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="YOUR_X_URL">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
 - 💻 GitHub: [@TanmayAk20](https://github.com/TanmayAk20)
 - 🌍 Portfolio: Coming Soon
 - 💼 LinkedIn: (https://www.linkedin.com/in/tanmay-shewale-a95192270/)
