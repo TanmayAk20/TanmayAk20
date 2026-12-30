@@ -36,11 +36,6 @@ A café ordering and management application featuring digital ordering and QR-ba
 
 ## 🌐 Connect With Me
 
-## 🌐 Connect With Me
-
-
-## 🌐 Connect With Me
-
 <p align="left">
   <a href="https://www.linkedin.com/in/tanmay-shewale-a95192270/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
